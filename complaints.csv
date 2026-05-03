@@ -1,0 +1,9 @@
+Complaint_ID,Date,Area,Category,Status,Closure_Time
+1,2024-01-01,Chennai,Water,Closed,2
+2,2024-01-02,Coimbatore,Electricity,Open,0
+3,2024-01-03,Madurai,Road,Closed,5
+4,2024-01-04,Chennai,Garbage,Closed,3
+5,2024-01-05,Salem,Water,Open,0
+6,2024-01-06,Chennai,Road,Closed,4
+7,2024-01-07,Madurai,Garbage,Open,0
+8,2024-01-08,Salem,Electricity,Closed,2
